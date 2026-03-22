@@ -5,16 +5,28 @@ using UnityEngine;
 [ExecuteInEditMode]
 public class CameraAdaptiveSize : MonoBehaviour
 {
-    public float targetWidth = 10f; // ∆елаема€ ширина видимой области
+    public float targetWidth = 10f;
+
+    private Camera _cam;
+    private float _lastAspect;
+
+    void Awake()
+    {
+        _cam = GetComponent<Camera>();
+    }
 
     void Update()
     {
-        Camera cam = GetComponent<Camera>();
-        if (cam.orthographic)
+        if (_cam == null) _cam = GetComponent<Camera>();
+
+        if (_cam.orthographic)
         {
-            // ¬ычисл€ем размер ортографики исход€ из текущего Aspect Ratio
-            // Ёто гарантирует, что по горизонтали всегда влезет нужный кусок сцены
-            cam.orthographicSize = targetWidth / cam.aspect / 2f;
+            float aspect = _cam.aspect;
+            if (Mathf.Abs(aspect - _lastAspect) > 0.001f)
+            {
+                _lastAspect = aspect;
+                _cam.orthographicSize = targetWidth / aspect / 2f;
+            }
         }
     }
 }
