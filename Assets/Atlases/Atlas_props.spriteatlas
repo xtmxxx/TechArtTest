@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas_props
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 8d59e706f505f5747bddf48d50a72d4a, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 4e84a750407ac774cbad811d1c08d25e, type: 3}
+  - {fileID: 21300000, guid: 43d594a1ad5d22c4a8d3704a8d8ab871, type: 3}
+  - {fileID: 21300000, guid: 6c994d03a9d03ca4f812c74209e4447e, type: 3}
+  - {fileID: 21300000, guid: 65864e04d7011e341932079b079bb718, type: 3}
+  - {fileID: 21300000, guid: c603d4c40654a8b468c07b1ed875572b, type: 3}
+  - {fileID: 21300000, guid: 64deab26328c96e48bd0d88e095887fb, type: 3}
+  - {fileID: 21300000, guid: acdd2c96b2799d84193d0c6e87712795, type: 3}
+  - {fileID: 21300000, guid: 399f92f735f4fd54b9378639bc06b26c, type: 3}
+  - {fileID: 21300000, guid: 79cfa5182cb8c1a4da17ceac108dacc6, type: 3}
+  - {fileID: 21300000, guid: e0595258182fa04468fca1921988688a, type: 3}
+  - {fileID: 21300000, guid: af2a1cf808bda9e40963196911feb16d, type: 3}
+  - {fileID: 21300000, guid: 338648397ef499b48a0a9b3d13a5ff56, type: 3}
+  - {fileID: 21300000, guid: 6bf1a879881444c4193a41af3a35c3a9, type: 3}
+  - {fileID: 21300000, guid: 18125ab92f0a8594abd531d11e1d190d, type: 3}
+  - {fileID: 21300000, guid: 4129be9ab946a3e40b41bd50aeaf484b, type: 3}
+  - {fileID: 21300000, guid: e0b2712ccff8d194faef0b1d3d9021d4, type: 3}
+  - {fileID: 21300000, guid: 0bfe6f9cd5b58174ba2a121fc86ed610, type: 3}
+  - {fileID: 21300000, guid: 313ef3fdd42bd45488ef6dca0ba604cf, type: 3}
+  - {fileID: 21300000, guid: 900bfb0ee78af214697840719562db17, type: 3}
+  - {fileID: 21300000, guid: e84103def67a6364ba8d7842d5d1c08c, type: 3}
+  - {fileID: 21300000, guid: 21541cee420b21b40993df5c390de148, type: 3}
+  - {fileID: 21300000, guid: 99d43e1f8cbd00343bbc8c293937aaaf, type: 3}
+  - {fileID: 21300000, guid: c4791bbf0f1c9864ea2abe8ccead5b72, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - smoke
+  - light
+  - icon_heart
+  - barrels
+  - Hand
+  - barrels_outline
+  - smoke_1
+  - fire
+  - door1_closed
+  - smoke_3
+  - barrels_shadow
+  - spider1
+  - Ladder
+  - icon_coin 1
+  - cloud
+  - door1_open
+  - door1_arch
+  - door3_arch
+  - Spider2
+  - shadow
+  - door2_arch
+  - fireplace
+  - smoke_2
+  m_RenderDataMap: {}
+  m_Tag: Atlas
+  m_IsVariant: 0
